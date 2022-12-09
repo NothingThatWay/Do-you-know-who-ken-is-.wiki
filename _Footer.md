@@ -1,1 +1,1 @@
-[](file:///C:/Users/16325006/Downloads/crocs.avif)
+![](file:///C:/Users/16325006/Downloads/flat,750x,075,f-pad,750x1000,f8f8f8.jpg)
