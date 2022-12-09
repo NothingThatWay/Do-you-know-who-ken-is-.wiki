@@ -1,1 +1,1 @@
-![](file:///C:/Users/16325006/Downloads/flat,750x,075,f-pad,750x1000,f8f8f8.jpg)
+file:///C:/Users/16325006/Downloads/ppawzo4o1sn51.webp
